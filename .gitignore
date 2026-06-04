@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env.local
+
+# Numba cache
+.numba_cache/
+numba_cache/
+
+# Parquet output logs (runtime generated)
+sisyphus_prod/test_suite/eurjpy_ticks_2026.parquet
+sisyphus_prod/process_a_io/logs/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Graphify (excluded by request)
+graphify/
+.graphify/
+*graphify*
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb

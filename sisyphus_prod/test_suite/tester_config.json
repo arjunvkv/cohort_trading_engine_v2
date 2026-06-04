@@ -1,0 +1,26 @@
+{
+  "tester": {
+    "bot_name": "Sisyphus Multi-Horizon Cohort Test Matrix",
+    "symbols": ["EURJPY", "EURUSD", "USDJPY"],
+    "timeframe": "M1",
+    "start_date": "01.01.2026 00:00",
+    "end_date": "01.06.2026 00:00",
+    "modelling": "Every tick based on real ticks",
+    "deposit": 25000,
+    "leverage": "1:100",
+    "simulated_latency_profile": {
+      "base_delay_ms": 65,
+      "jitter_amplitude_ms": 25,
+      "enforce_asymmetric_slippage": true
+    },
+    "validation": {
+      "win_rate_min": 0.565,
+      "win_rate_max": 0.615,
+      "max_drawdown_pct": 15.0,
+      "min_profit_factor": 1.2,
+      "commission_per_lot": 3.5,
+      "swap_long_per_night": -0.45,
+      "swap_short_per_night": 0.10
+    }
+  }
+}
