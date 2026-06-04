@@ -31,11 +31,6 @@ sisyphus_prod/process_a_io/logs/
 .DS_Store
 Thumbs.db
 
-# Graphify (excluded by request)
-graphify/
-.graphify/
-*graphify*
-
 # Jupyter
 .ipynb_checkpoints/
 *.ipynb
